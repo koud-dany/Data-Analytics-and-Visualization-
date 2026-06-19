@@ -1,0 +1,56 @@
+# Logical
+
+Employee
+-
+id PK
+Name
+Age
+Address
+Zipcode FK - Zipcode.Zip_Code
+
+Zipcode
+-
+Zip_Code PK
+City
+State
+
+Employee_Email
+-
+id PK
+Employee_ID FK - Employee.id
+Email
+
+Owner
+-
+id PK
+First_Name
+Last_Name
+
+Estate
+-
+id PK
+Owner_ID FK - Owner.id
+Estate_Type FK - Estate_Type.id
+Address
+Zip_Code FK - Zipcode.Zip_Code
+
+Estate_Type
+-
+id PK
+Estate_Type
+
+Agent
+-
+id PK
+First_Name
+Last_Name
+
+Region
+-
+id PK
+Region_Name
+
+Agent_Region
+-
+Agent_id FK - Agent.id
+Region_id FK - Region.id

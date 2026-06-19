@@ -1,0 +1,112 @@
+# Physical
+
+Employee
+-
+id INT PK
+name VARCHAR(255)
+age INT
+address VARCHAR(255)
+zip_code INT FK - Zipcode.zip_code
+
+Zipcode
+-
+zip_code INT PK
+city VARCHAR(255)
+state VARCHAR(255)
+
+Employee_Email
+-
+id PK INT
+employee_id INT FK >- Employee.id
+email VARCHAR(255)
+
+Owner
+-
+id INT PK
+first_name VARCHAR(255)
+last_name VARCHAR(255)
+
+Estate
+-
+id INT PK
+owner_id INT FK - Owner.id
+estate_type VARCHAR(255) FK - Estate_Type.id
+address VARCHAR(255)
+zip_code INT FK - Zipcode.zip_code
+
+Estate_Type
+-
+id INT PK
+type VARCHAR(255)
+
+Agent
+-
+id INT PK
+first_name VARCHAR(255)
+last_name VARCHAR(255)
+
+Region
+-
+id INT PK
+region_name VARCHAR(255)
+
+Agent_Region
+-
+agent_id INT FK >- Agent.id
+region_id INT FK >- Region.id
+# Physical
+
+Employee
+-
+id INT PK
+name VARCHAR(255)
+age INT
+address VARCHAR(255)
+zip_code INT FK - Zipcode.zip_code
+
+Zipcode
+-
+zip_code INT PK
+city VARCHAR(255)
+state VARCHAR(255)
+
+Employee_Email
+-
+id PK INT
+employee_id INT FK >- Employee.id
+email VARCHAR(255)
+
+Owner
+-
+id INT PK
+first_name VARCHAR(255)
+last_name VARCHAR(255)
+
+Estate
+-
+id INT PK
+owner_id INT FK - Owner.id
+estate_type VARCHAR(255) FK - Estate_Type.id
+address VARCHAR(255)
+zip_code INT FK - Zipcode.zip_code
+
+Estate_Type
+-
+id INT PK
+type VARCHAR(255)
+
+Agent
+-
+id INT PK
+first_name VARCHAR(255)
+last_name VARCHAR(255)
+
+Region
+-
+id INT PK
+region_name VARCHAR(255)
+
+Agent_Region
+-
+agent_id INT FK >- Agent.id
+region_id INT FK >- Region.id
